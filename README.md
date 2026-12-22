@@ -1,4 +1,6 @@
 # mailpeel-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dannymaster1995-developer-mailpeel-mcp-30bcad6a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dannymaster1995-developer-mailpeel-mcp-30bcad6a)
+
 
 Zero-dependency, read-only `stdio` [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for the [MailPeel](https://mailpeel.com) Public REST API v1.
 
