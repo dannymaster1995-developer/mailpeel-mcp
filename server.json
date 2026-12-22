@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dannymaster1995-developer/mailpeel-mcp",
+  "description": "Zero-dependency, read-only stdio MCP server for MailPeel parsed emails, PDFs, and CSVs.",
+  "repository": {
+    "url": "https://github.com/dannymaster1995-developer/mailpeel-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mailpeel.com/docs/integrations/mcp",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mailpeel-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MAILPEEL_API_KEY",
+          "description": "Read-only MailPeel API key matching mp_live_<8 lowercase chars>_<43 base64url chars>.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "MAILPEEL_API_BASE_URL",
+          "description": "Optional HTTPS API origin override (https://app.mailpeel.com or https://dev.mailpeel.com).",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "mailpeel-mcp",
+  "version": "0.1.1",
+  "mcpName": "io.github.dannymaster1995-developer/mailpeel-mcp",
+  "description": "Read-only stdio MCP server for MailPeel Public REST API v1",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mailpeel",
+    "email-parser",
+    "stdio"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://mailpeel.com/docs/integrations/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dannymaster1995-developer/mailpeel-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dannymaster1995-developer/mailpeel-mcp/issues"
+  },
+  "bin": {
+    "mailpeel-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node --input-type=module -e \"import { chmodSync } from 'node:fs'; chmodSync('dist/index.js', 0o755);\"",
+    "lint": "tsc --noEmit -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
