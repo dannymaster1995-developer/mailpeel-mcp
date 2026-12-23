@@ -1,5 +1,7 @@
 # mailpeel-mcp
 
+[![mailpeel-mcp MCP server](https://glama.ai/mcp/servers/dannymaster1995-developer/mailpeel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dannymaster1995-developer/mailpeel-mcp)
+
 Zero-dependency, read-only `stdio` [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for the [MailPeel](https://mailpeel.com) Public REST API v1.
 
 Query account usage, parsers, confirmed schemas, parsed emails, attachment summaries, and bounded CSV slices directly from Claude Desktop, Cursor, or Antigravity without opening a local port, installing runtime dependencies, or writing files to disk.
@@ -8,6 +10,14 @@ For the REST API reference, scopes, and rate limits, see [https://mailpeel.com/d
 
 - Public repository: [https://github.com/dannymaster1995-developer/mailpeel-mcp](https://github.com/dannymaster1995-developer/mailpeel-mcp)
 - Official MCP Registry ID: `io.github.dannymaster1995-developer/mailpeel-mcp`
+- Glama MCP directory: [https://glama.ai/mcp/servers/dannymaster1995-developer/mailpeel-mcp](https://glama.ai/mcp/servers/dannymaster1995-developer/mailpeel-mcp)
+
+## Glama MCP Server Listing
+
+You can preview `mailpeel-mcp` on its [Glama MCP server listing](https://glama.ai/mcp/servers/dannymaster1995-developer/mailpeel-mcp) before installing it locally:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Requirements
 
